@@ -2,6 +2,7 @@ package io.homeassistant.companion.android.assist
 
 import android.content.Context
 import android.media.AudioManager
+import io.homeassistant.companion.android.assist.service.WakeWordMediator
 import io.homeassistant.companion.android.assist.wakeword.WakeWordListenerFactory
 import io.homeassistant.companion.android.common.assist.DefaultAssistAudioStrategy
 import io.homeassistant.companion.android.common.util.VoiceAudioRecorder
@@ -32,6 +33,7 @@ class AssistAudioStrategyFactoryTest {
             voiceAudioRecorder = voiceAudioRecorder,
             wakeWordListenerFactory = wakeWordListenerFactory,
             assistConfigManager = assistConfigManager,
+            wakeWordMediator = WakeWordMediator(),
         )
     }
 

@@ -137,7 +137,7 @@ class AssistSettingsViewModel @Inject internal constructor(
     /**
      * Notify the ViewModel that a wake word was detected by the service.
      *
-     * Called by the Fragment when it receives the broadcast from the service.
+     * Called by the Fragment when the service reports a detection.
      * Only updates the UI when test mode is active.
      * Detection feedback resets after a debounce period.
      */
@@ -155,7 +155,6 @@ class AssistSettingsViewModel @Inject internal constructor(
      * Toggle the test mode UI state.
      *
      * Called by the Fragment when the user starts or stops testing.
-     * The Fragment handles BroadcastReceiver registration.
      */
     fun setTestingWakeWord(testing: Boolean) {
         wakeWordResetJob?.cancel()
